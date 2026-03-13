@@ -1,0 +1,222 @@
+body{
+  background-color: #444141;
+  padding: 0%;
+  margin: 0%;
+  width: 100vw;
+  height: 100vh;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0%;
+  margin: 0%;
+}
+
+.publi-1, .publi-2 {
+  display: flex;
+  color: rgb(223, 218, 218);
+  text-align: center;
+  width: 20%;
+  height: 100%;
+}
+
+h6{
+  margin: auto;
+}
+
+.App {
+  background-color: #ffffff;
+  width: 60%;
+  height: 100%;
+}
+
+.cabecera {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  margin: 5px 0 0 10px;
+  height: 1.56cm;
+  width: 1.61cm;
+}
+
+hr{
+  padding: 0;
+  margin: 0;
+  border: none;
+  width: 100%;
+  border-top: 5px solid;
+  height: 0; 
+}
+
+.footer hr{
+  border-top: 2px solid;
+}
+
+.green, .footer .green {
+  border-top-color: #00ff00;
+}
+.red, .footer .red {
+  border-top-color: #ff0000;
+}
+.yellow, .footer .yellow {
+  border-top-color: #ffff00;
+}
+
+.date{
+  display: flex;
+  width: 100%;
+  padding-left: 0.5cm;
+}
+
+input{
+  border:0;
+  border-bottom: 1px solid #000;
+  height: 20px;
+  margin: 15px 10px 0 10px;
+  text-align: center;
+  width: 30%;
+  background-color: transparent;
+}
+
+.info{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.info input{
+  width: 5%;
+  margin: 0;
+  background-color: transparent;
+}
+
+.info p{
+  margin: 0;
+  padding: 0;
+  font-weight: bold;
+}
+
+.more-info, .datafinal{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.more-info input,.more-info p, .datafinal input{
+  margin: 0;
+}
+
+.nombre{
+  width: 85%;
+}
+
+.valor{
+  width: 20%;
+} 
+
+.tabla {
+  margin-left: 5%;
+  margin-top: 5%;
+  width: 80%;
+  border-collapse: collapse;
+}
+.tabla thead{
+  background-color: #7e9abe;
+  color: #000000;
+}
+.tabla th, .tabla td{
+  border: 1px solid #000;
+  text-align: center;
+} 
+
+.tabla input{
+  border:none;
+  margin: 0;
+  width: 90%;
+}
+
+.add-row {
+  margin-top: 2%;
+  margin-left: 5%;
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.delete-row {
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #ff0000;
+  border:none;
+}
+
+.datafinal p{
+  margin: 0;
+  font-size: 1rem;
+}
+
+.print {
+  display: flex;
+  width: 100%;
+  height: 3%;
+  justify-content: center;
+  margin-top: 2%;
+}
+
+.print input{
+  border:1px solid #000;
+  
+  cursor: pointer;
+  padding: 1.5%  3%;
+  background-color: #b4b1b1;
+  width: 10%;
+}
+
+.footer {
+  margin-top: 5%;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.6rem;
+}
+
+.footer a{
+  font-size: 0.8rem;
+}
+
+@media print {
+  body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+  }
+  .add-row, .delete-row, .bttnprint {
+    display: none;
+  }
+  .publi-1, .publi-2 {
+    display: none;
+  }
+  .App {
+    width: 100%; 
+    margin: 0;
+    padding: 0;
+  }  
+  @page {
+    margin: 0.5cm; 
+  }
+}
