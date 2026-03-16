@@ -83,7 +83,7 @@ function Tabla({ filas, setFilas }) {
               <th>vr Efectiva</th>
               <th>vr Fallida</th>
               <th>vr Periferia</th>
-              <th style={{ padding: '0 10px 0 10px' }}>Total</th>
+              <th style={{ padding: '0 15px 0 15px' }}>Total</th>
             </tr>
           </thead>
           <tbody>
